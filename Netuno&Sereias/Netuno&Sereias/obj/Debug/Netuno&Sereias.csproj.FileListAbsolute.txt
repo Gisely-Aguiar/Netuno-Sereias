@@ -1,0 +1,16 @@
+C:\Users\professor\Downloads\Netuno&Sereias\Netuno&Sereias\bin\Debug\Netuno&Sereias.exe.config
+C:\Users\professor\Downloads\Netuno&Sereias\Netuno&Sereias\bin\Debug\Netuno&Sereias.exe
+C:\Users\professor\Downloads\Netuno&Sereias\Netuno&Sereias\bin\Debug\Netuno&Sereias.pdb
+C:\Users\professor\Downloads\Netuno&Sereias\Netuno&Sereias\obj\Debug\Netuno&Sereias.csprojResolveAssemblyReference.cache
+C:\Users\professor\Downloads\Netuno&Sereias\Netuno&Sereias\obj\Debug\Netuno_Sereias.MainForm.resources
+C:\Users\professor\Downloads\Netuno&Sereias\Netuno&Sereias\obj\Debug\Netuno&Sereias.csproj.GenerateResource.Cache
+C:\Users\professor\Downloads\Netuno&Sereias\Netuno&Sereias\obj\Debug\Netuno&Sereias.exe
+C:\Users\professor\Downloads\Netuno&Sereias\Netuno&Sereias\obj\Debug\Netuno&Sereias.pdb
+D:\Netuno&Sereias\Netuno&Sereias\bin\Debug\Netuno&Sereias.exe.config
+D:\Netuno&Sereias\Netuno&Sereias\bin\Debug\Netuno&Sereias.exe
+D:\Netuno&Sereias\Netuno&Sereias\bin\Debug\Netuno&Sereias.pdb
+D:\Netuno&Sereias\Netuno&Sereias\obj\Debug\Netuno&Sereias.csprojResolveAssemblyReference.cache
+D:\Netuno&Sereias\Netuno&Sereias\obj\Debug\Netuno_Sereias.MainForm.resources
+D:\Netuno&Sereias\Netuno&Sereias\obj\Debug\Netuno&Sereias.csproj.GenerateResource.Cache
+D:\Netuno&Sereias\Netuno&Sereias\obj\Debug\Netuno&Sereias.exe
+D:\Netuno&Sereias\Netuno&Sereias\obj\Debug\Netuno&Sereias.pdb
